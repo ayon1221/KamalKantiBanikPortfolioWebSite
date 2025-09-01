@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>World Bank</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link rel="stylesheet" href="css/animate.css" />
+
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+
+    <link rel="stylesheet" href="css/flaticon.css" />
+    <link rel="stylesheet" href="css/worldbank.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Add Google Font Start -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Add Google Font End -->
+
+    <style>
+      .navbar-brand.logo_text_style {
+        font-weight: bold;
+        font-size: 18px;
+        margin-right: 10%;
+      }
+
+      .nav-link {
+        color: #fff !important;
+      }
+
+      .nav-link:hover {
+        text-decoration: underline;
+      }
+
+      .offcanvas {
+        width: 250px;
+      }
+
+      html {
+        scroll-padding-top: 70px;
+      }
+
+      [id] {
+        scroll-margin-top: 70px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler d-lg-none me-2"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+          aria-controls="mobileMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <a class="navbar-brand logo_text_style" href="https://kamalkantibanik.in/"
+          >Kamal Kanti Banik</a
+        >
+
+        <div class="collapse navbar-collapse d-none d-lg-block" id="ftco-nav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a href="index#home-section" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="index#about-section" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="index#projects-section" class="nav-link"
+                >Projects</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="https://kamalkantibanik.in/indus" class="nav-link">INDUS</a>
+            </li>
+            <li class="nav-item">
+              <a href="https://kamalkantibanik.in/squarkart" class="nav-link"
+                >E‑COMMERCE</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="index#contact-section" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Offcanvas placed _outside_ nav for proper Bootstrap behavior -->
+    <div
+      class="offcanvas offcanvas-start text-bg-dark d-lg-none"
+      tabindex="-1"
+      id="mobileMenu"
+      aria-labelledby="mobileMenuLabel"
+      data-bs-hideresize="true"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="mobileMenuLabel">Menu</h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a
+              href="index#home-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="index#about-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >About</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="index#projects-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >Projects</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://kamalkantibanik.in/indus"
+              class="nav-link"
+              >INDUS</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://kamalkantibanik.in/squarkart"
+              class="nav-link"
+              >E‑COMMERCE</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="index#contact-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document.querySelectorAll(".offcanvas .nav-link").forEach((link) => {
+        link.addEventListener("click", function () {
+          const offcanvasEl = bootstrap.Offcanvas.getInstance(
+            document.getElementById("mobileMenu")
+          );
+          if (offcanvasEl) offcanvasEl.hide();
+          const target = document.querySelector(this.getAttribute("href"));
+          setTimeout(() => {
+            if (target) target.scrollIntoView({ behavior: "smooth" });
+          }, 300);
+        });
+      });
+    </script>
+
+    <div class="bamboo_tree_top_only_margin">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div>
+              <h1 class="world_bank_top_header">
+                A case study on augmentation of water conservation and
+                rejuvenation of sources through bamboo plantation by Kamal Kanti
+                Banik : -
+              </h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <!-- <div class="col-lg-4">
+            <div>
+              <img src="images/bamboo_tree_1.PNG" class="responsive_image" title="bamboo_tree_1" alt="bamboo_tree_1" loading="eager" decoding="async" fetchpriority="high" rel="preload" as="image" />
+            </div>
+          </div> -->
+        <div class="col-lg-12">
+          <div>
+            <div class="padding_about">
+              <div
+                class="media block-6 services d-block bg-white rounded-lg shadow ftco-animate fadeInUp ftco-animated"
+              >
+                <!-- <div
+                    class="icon d-flex align-items-center justify-content-center"
+                  >
+                    <span class="flaticon-3d-design"></span>
+                  </div> -->
+                <div class="media-body">
+                  <h3 class="heading mb-3">Problem Statement</h3>
+                  <p>
+                    Despite the state of Tripura is endowed with appreciable
+                    rainfall, during the last three decades it is witnessed that
+                    the perennial sources of water in the river and its branch,
+                    water falls are either dried up. Its showing result declined
+                    yield due to the impact of on-going various anthropogenic
+                    interventions like deforestation, urbanisation and
+                    traditional Jhum cultivation, cultivation of cash crops.
+                    Which are destabilised the water based economy in both the
+                    rural and urban areas. Primarily its major suffers are the
+                    land based earning community and drinking water users
+                    community.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- <div class="col-lg-4">
+            <div>
+              <img src="images/bamboo_tree_2.PNG" class="responsive_image" title="bamboo_tree_2" alt="bamboo_tree_2" loading="eager" decoding="async" fetchpriority="high" rel="preload" as="image" />
+            </div>
+          </div> -->
+      </div>
+    </div>
+
+    <!-- <style>
+      .equal-container {
+        display: flex;
+        gap: 20px; /* মাঝে একটু ফাঁক */
+      }
+
+      .equal-item {
+        flex: 1; /* দুই div কে সমান প্রাধান্য দেবে */
+        background-color: #e8f8f5;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+    </style> -->
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div>
+            <!-- <p class="world_bank_paragrapg_tag">
+                For the better understanding and to address the above stated issues, PRA study was carried out by Dishari, an NGO of Tripura, in the tribal helmets of Ganganagar ADC Village namely the ‘Rubia Para ‘ and ‘Debbarma Para’ located on the upstream area on Khwoai River in Dhalai district of Tripura.
+The study was undertaking in a participatory mode involving the local community and the panchayet representatives. 
+
+              </p> -->
+
+            <div class="padding_about">
+              <div
+                class="media block-6 services d-block bg-white rounded-lg shadow ftco-animate fadeInUp ftco-animated"
+              >
+                <!-- <div
+                    class="icon d-flex align-items-center justify-content-center"
+                  >
+                    <span class="flaticon-3d-design"></span>
+                  </div> -->
+                <div class="media-body">
+                  <!-- <h3 class="heading mb-3">Problem Statement</h3> -->
+                  <p>
+                    For the better understanding and to address the above stated
+                    issues, PRA study was carried out by Dishari, an NGO of
+                    Tripura, in the tribal helmets of Ganganagar ADC Village
+                    namely the ‘Rubia Para ‘ and ‘Debbarma Para’ located on the
+                    upstream area on Khwoai River in Dhalai district of Tripura.
+                    The study was undertaking in a participatory mode involving
+                    the local community and the panchayet representatives.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div>
+            <img
+              src="images/bamboo_tree_1.PNG"
+              alt="bamboo_tree_1"
+              title="bamboo_tree_1"
+              class="responsive_image"
+              loading="lazy"
+              decoding="async"
+              fetchpriority="high"
+              rel="preload"
+              as="image"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <div>
+            <div class="padding_about">
+              <div
+                class="media block-6 services d-block bg-white rounded-lg shadow ftco-animate fadeInUp ftco-animated"
+              >
+                <!-- <div
+                    class="icon d-flex align-items-center justify-content-center"
+                  >
+                    <span class="flaticon-3d-design"></span>
+                  </div> -->
+                <div class="media-body">
+                  <!-- <h3 class="heading mb-3">Problem Statement</h3> -->
+                  <p>
+                    Although the state of Tripura is located in the highly
+                    rainfall zone of northeast India, still extreme water
+                    scarcity is felt in many pockets during the dry season
+                    (winter season). This could mainly be attributed to the
+                    practice of shifting cultivation where the forest areas are
+                    burnt to clear the areas for cultivation of paddy and other
+                    vegetables. Studies have revealed that during burning (Fig-1
+                    &2) of the forest, the soils are also charred and it gives
+                    rise to a hydrophobic property of the soil, micro organisam
+                    and it decreases the infiltration capacity of the soil.
+                    Thus, the ground water recharge in the jhum cultivation area
+                    is significantly hindered which ultimately reduces the soil
+                    moisture and the stream flow in the area. Therefore, even
+                    though the area experiences high rainfall during rainy
+                    season, the ground water recharge remains minimal. The land
+                    remained covered with small herbs as shrubs and big trees
+                    are often being cut and burnt during the forest fire for
+                    shifting cultivation.
+                    <br />
+                    Fig-1&2 Forests are being burnt to create room for jhum
+                    cultivation by the tribal farmers in Ganganagar ADC Village,
+                    Dhalai district Tripura. After exhaustiveburning, the fired
+                    wood also chars the soil to turn it to a hydrophobic soil.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div>
+            <div class="padding_about">
+              <div
+                class="media block-6 services d-block bg-white rounded-lg shadow ftco-animate fadeInUp ftco-animated"
+              >
+                <!-- <div
+                    class="icon d-flex align-items-center justify-content-center"
+                  >
+                    <span class="flaticon-3d-design"></span>
+                  </div> -->
+                <div class="media-body">
+                  <h3 class="heading mb-3">Our Interventions:</h3>
+                  <p>
+                    In view of rapid dying of water resources because of
+                    degradation of forestry through Jhum cultivation, Dishari,
+                    an NGO of Tripura, based at Belonia adopted an initiative to
+                    rejuvenate the dying sources through Bamboo plantation in
+                    the 20 hectares of degraded Jhum land on 2012.
+                    <br />
+                    Besides, it was envisaged that apart from the proliferation
+                    of biodiversity and improvement of hydro-ecology, the
+                    beneficiaries i.e. the owner of the degraded land can earn
+                    from the bamboo plantation after it is fully grown. For
+                    this, Dishari first organised awareness camps among the
+                    local community to apprise them on the issues.
+                    <br />
+                    The field workers of Dishari were trained about the
+                    activities. The work was undertaken in 2012 and the project
+                    was undertaken with the financial support of IGDC Project.
+                    Upstream areas of Khowai River in Dhalai district of
+                    Tripura.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="ftco-footer ftco-section">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Lets talk about</h2>
+              <p>
+                Kamal Kanti Banik – Visionary entrepreneur, independent researcher, and dedicated protector of India’s cultural and environmental heritage, working from Belonia, Tripura to drive innovation, awareness, and grassroots change.
+              </p>
+              <p><a href="#" class="btn btn-primary">Learn more</a></p>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4 ml-md-4">
+              <h2 class="ftco-heading-2">Links</h2>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Home</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>About</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Services</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Projects</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Services</h2>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Web Design</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Web
+                    Development</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Business
+                    Strategy</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Data
+                    Analysis</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Graphic
+                    Design</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Have a Questions?</h2>
+              <div class="block-23 mb-3">
+                <ul>
+                  <li>
+                    <span class="icon fa fa-map marker"></span
+                    ><span class="text"
+                      >203 Fake St. Mountain View, San Francisco, California,
+                      USA</span
+                    >
+                  </li>
+                  <li>
+                    <a href="#"
+                      ><span class="icon fa fa-phone"></span
+                      ><span class="text">+2 392 3929 210</span></a
+                    >
+                  </li>
+                  <li>
+                    <a href="#"
+                      ><span class="icon fa fa-paper-plane pr-4"></span
+                      ><span class="text">info@yourdomain.com</span></a
+                    >
+                  </li>
+                </ul>
+              </div>
+              <ul class="ftco-footer-social list-unstyled mt-2">
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-twitter"></span></a>
+                </li>
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-facebook"></span></a>
+                </li>
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-instagram"></span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12 text-center">
+            <p>
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+              Copyright &copy;
+              <script>
+                document.write(new Date().getFullYear());
+              </script>
+              All rights reserved | This template is made with
+              <i class="fa fa-heart" aria-hidden="true"></i> by
+              <a href="https://colorlib.com" target="_blank">Colorlib</a>
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- loader -->
+    <div id="ftco-loader" class="show fullscreen">
+      <svg class="circular" width="48px" height="48px">
+        <circle
+          class="path-bg"
+          cx="24"
+          cy="24"
+          r="22"
+          fill="none"
+          stroke-width="4"
+          stroke="#eeeeee"
+        />
+        <circle
+          class="path"
+          cx="24"
+          cy="24"
+          r="22"
+          fill="none"
+          stroke-width="4"
+          stroke-miterlimit="10"
+          stroke="#F96D00"
+        />
+      </svg>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/scrollax.min.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+    <script src="js/google-map.js"></script>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

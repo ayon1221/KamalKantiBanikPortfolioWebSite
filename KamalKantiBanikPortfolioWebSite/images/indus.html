@@ -1,0 +1,865 @@
+<!-- Due to length limitations, the full HTML has been split across parts -->
+<!-- Part 1: The full HTML will be posted in the next few messages for manageability -->
+
+<!-- PART 1 -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Indus</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+    <link rel="stylesheet" href="css/flaticon.css" />
+    <link rel="stylesheet" href="css/worldbank.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      .navbar-brand.logo_text_style {
+        font-weight: bold;
+        font-size: 18px;
+        margin-right: 10%;
+      }
+
+      .nav-link {
+        color: #fff !important;
+      }
+
+      .nav-link:hover {
+        text-decoration: underline;
+      }
+
+      .offcanvas {
+        width: 250px;
+      }
+
+      html {
+        scroll-padding-top: 70px;
+      }
+
+      [id] {
+        scroll-margin-top: 70px;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      header {
+        background-image: url("images/1.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #fff;
+        position: relative;
+      }
+
+      header::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+      }
+
+      @media (max-width: 768px) {
+        header {
+          height: 40vh;
+        }
+
+        header h1 {
+          font-size: 2rem;
+        }
+      }
+      header h1 {
+        font-size: 3rem;
+        /* background-color: rgba(0, 0, 0, 0.5); */
+        padding: 10px 20px;
+        border-radius: 10px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      .section {
+        margin-bottom: 60px;
+        padding: 50px 20px;
+        background-color: #f4f6f8;
+      }
+
+      .section h2 {
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+        color: #2c3e50;
+        text-align: center;
+        font-weight: 700;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+      }
+
+      .card {
+        padding: 25px;
+        border-radius: 16px;
+        background-color: #ffffff;
+        color: #000000;
+        position: relative;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        transition: transform 0.4s ease, box-shadow 0.4s ease,
+          background-color 0.4s ease;
+        opacity: 0;
+        transform: translateY(50px) scale(0.98);
+        animation: cardShuffleFadeIn 1s ease forwards;
+        z-index: 0;
+      }
+
+      .card:nth-child(1),
+      .card:nth-child(2),
+      .card:nth-child(3),
+      .card:nth-child(4) {
+        animation-delay: 0.2s;
+      }
+
+      .card:nth-child(2) {
+        animation-delay: 0.4s;
+      }
+      .card:nth-child(3) {
+        animation-delay: 0.6s;
+      }
+      .card:nth-child(4) {
+        animation-delay: 0.8s;
+      }
+
+      .card h3 {
+        margin-bottom: 12px;
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: #000000;
+      }
+
+      .card p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        color: #333333;
+      }
+
+      .card:hover {
+        background-color: #b1b493;
+        transform: translateY(-15px) scale(1.02);
+        box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+        z-index: 10;
+      }
+
+      @keyframes cardShuffleFadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(50px) scale(0.98) rotateZ(-1deg);
+        }
+        60% {
+          transform: translateY(-5px) scale(1.02) rotateZ(1deg);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0px) scale(1) rotateZ(0deg);
+        }
+      }
+
+      @media (max-width: 767px) {
+        .card {
+          margin-bottom: 20px;
+        }
+      }
+
+      .cta {
+        text-align: center;
+        margin-top: 40px;
+      }
+
+      .cta p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+      }
+
+      .cta a {
+        background-color: #1abc9c;
+        color: white;
+        padding: 15px 30px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: background-color 0.3s;
+      }
+
+      .cta a:hover {
+        background-color: #16a085;
+      }
+
+      .buy-now-section {
+        text-align: center;
+        padding: 60px 20px;
+        background-color: #e3f2fd;
+      }
+
+      .buy-now-section h2 {
+        color: #1e3d59;
+        font-weight: 700;
+        margin-bottom: 30px;
+      }
+
+      .buy-now-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+      }
+
+      .buy-now-links a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        background-color: #ffffff;
+        padding: 12px 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      .buy-now-links a:hover {
+        transform: translateY(-5px);
+      }
+
+      .buy-now-links img {
+        height: 40px;
+        object-fit: contain;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      .presenters {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+      }
+
+      .presenter-card {
+        background-color: #ffffff;
+        border-radius: 16px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        width: 100%;
+        max-width: 350px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 24px;
+      }
+
+      .presenter-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+      }
+
+      .presenter-img {
+        width: 100%;
+        max-height: 200px;
+        height: auto;
+        border-radius: 12px;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+      }
+
+      .presenter-name {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-top: 18px;
+        color: #1e1e1e;
+      }
+
+      .presenter-title {
+        font-size: 1rem;
+        color: #6b6b6b;
+        margin-top: 6px;
+      }
+
+      @media (min-width: 768px) {
+        .presenters {
+          flex-direction: row;
+          align-items: stretch;
+        }
+
+        .presenter-card {
+          flex: 1;
+          max-width: 400px;
+        }
+      }
+
+      @media (max-width: 767px) {
+        .presenters {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler d-lg-none me-2"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+          aria-controls="mobileMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <a class="navbar-brand logo_text_style" href="index.html"
+          >Kamal Kanti Banik</a
+        >
+
+        <div class="collapse navbar-collapse d-none d-lg-block" id="ftco-nav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a href="index.html#home-section" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#about-section" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#projects-section" class="nav-link"
+                >Projects</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="https://kamalkantibanik.in/indus.html" class="nav-link"
+                >INDUS</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="index.html#contact-e_commerce" class="nav-link"
+                >E‑COMMERCE</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="index.html#contact-section" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Offcanvas placed _outside_ nav for proper Bootstrap behavior -->
+    <div
+      class="offcanvas offcanvas-start text-bg-dark d-lg-none"
+      tabindex="-1"
+      id="mobileMenu"
+      aria-labelledby="mobileMenuLabel"
+      data-bs-hideresize="true"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="mobileMenuLabel">Menu</h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a
+              href="index.html#home-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="index.html#about-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >About</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="index.html#projects-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >Projects</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://kamalkantibanik.in/indus.html"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >INDUS</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="index.html#contact-e_commerce"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >E‑COMMERCE</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="index.html#contact-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document.querySelectorAll(".offcanvas .nav-link").forEach((link) => {
+        link.addEventListener("click", function () {
+          const offcanvasEl = bootstrap.Offcanvas.getInstance(
+            document.getElementById("mobileMenu")
+          );
+          if (offcanvasEl) offcanvasEl.hide();
+          const target = document.querySelector(this.getAttribute("href"));
+          setTimeout(() => {
+            if (target) target.scrollIntoView({ behavior: "smooth" });
+          }, 300);
+        });
+      });
+    </script>
+    <style>
+      .hello_background_imaeg {
+        background-image: url(../KamalSirWebSite/images/1.jpg);
+      }
+    </style>
+    <!-- Header -->
+    <header clsss="hello_background_imaeg">
+      <h1>Indus – Knowledge of Life</h1>
+    </header>
+    <div class="container">
+      <h2>Presented by</h2>
+      <div class="presenters">
+        <div class="presenter-card">
+          <img
+            class="presenter-img"
+            src="images/AuthorBigImage.png"
+            alt="Acharya Subhendu Sorcar"
+          />
+          <div class="presenter-name">Acharya Subhendu Sorcar</div>
+          <div class="presenter-title">Author & Researcher</div>
+        </div>
+
+        <div class="presenter-card">
+          <img
+            class="presenter-img"
+            src="images/publisher_image.jpg"
+            alt="Kamal Kanti Banik"
+          />
+          <div class="presenter-name">Kamal Kanti Banik</div>
+          <div class="presenter-title">Social Entrepreneur</div>
+        </div>
+      </div>
+    </div>
+    <!-- Feature Cards Section -->
+    <div class="section">
+      <h2>Key Features</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>150+ Chapters</h3>
+          <p>
+            Explores a wide array of subjects related to ancient Indian
+            civilization and culture.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Multi-disciplinary Insights</h3>
+          <p>
+            Offers rich knowledge across philosophy, science, society, and
+            technology.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Archaeological Techniques</h3>
+          <p>Utilizes cutting-edge methods to uncover Indus Valley secrets.</p>
+        </div>
+        <div class="card">
+          <h3>Scientific Contributions</h3>
+          <p>
+            Highlights how ancient science paved the way for modern innovations.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Value Proposition</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Vedic Wisdom</h3>
+          <p>
+            Gain an understanding of the philosophies that influenced ancient
+            Indian society.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Ancient Science</h3>
+          <p>
+            Explore innovations that contributed to the evolution of today’s
+            technology.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="grid">
+        <div class="card">
+          <img src="images/Horoppa_1.jpg" alt="" />
+        </div>
+        <div class="card">
+          <img src="images/Horoppa_2.jpg" alt="" />
+        </div>
+        <div class="card">
+          <img src="images/IndusBookImage_1A.jpg" alt="" />
+        </div>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Who is it for?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Researchers</h3>
+          <p>
+            Comprehensive insights into the Indus Civilization and ancient
+            innovations.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Historians</h3>
+          <p>
+            Detailed context and narrative for historical study and archival
+            reference.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Educators</h3>
+          <p>
+            Rich material for developing lesson plans, workshops, and curriculum
+            content.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="cta">
+      <p>Ready to dive into history's greatest untold stories?</p>
+      <a href="#buy">Get the Book</a>
+    </div>
+
+    <style>
+      .buy-now-section {
+        padding: 60px 20px;
+        background-color: #f8f9fa;
+        text-align: center;
+      }
+
+      .buy-now-section h2 {
+        font-size: 2.2rem;
+        margin-bottom: 40px;
+        color: #2c3e50;
+        font-weight: 700;
+      }
+
+      .buy-now-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+      }
+
+      .buy-now-links a {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 25px;
+        border-radius: 12px;
+        background-color: #ffffff;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        text-decoration: none;
+        color: #2c3e50;
+        font-weight: 600;
+        font-size: 1.1rem;
+      }
+
+      .buy-now-links a:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      .buy-now-links img {
+        width: 120px;
+        height: auto;
+        object-fit: contain;
+      }
+
+      /* For small screens */
+      @media (max-width: 600px) {
+        .buy-now-links {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .buy-now-links a {
+          width: 100%;
+          max-width: 320px;
+          justify-content: center;
+        }
+
+        .buy-now-links img {
+          width: 100px;
+        }
+      }
+    </style>
+    <!-- Purchase Section -->
+    <section class="buy-now-section" id="buy">
+      <div class="container">
+        <h2>Get Your Copy Now</h2>
+        <div class="buy-now-links">
+          <a href="https://www.amazon.in" target="_blank">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
+              alt="Amazon"
+              style="height: 30px; margin-top: 10px"
+            />
+            <span>Buy on Amazon</span>
+          </a>
+          <a href="https://www.squarkart.com" target="_blank">
+            <img
+              src="https://squarkart.com/_next/static/media/SquarkatLogo.95899874.png"
+              alt="Squarkart"
+            />
+            <span>Buy on Squarkart</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="ftco-footer ftco-section" style="padding-bottom: 0px">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Lets talk about</h2>
+              <p>
+                Kamal Kanti Banik – Visionary entrepreneur, independent
+                researcher, and dedicated protector of India’s cultural and
+                environmental heritage, working from Belonia, Tripura to drive
+                innovation, awareness, and grassroots change.
+              </p>
+              <!-- <p><a href="#" class="btn btn-primary">Learn more</a></p> -->
+              <ul class="ftco-footer-social list-unstyled mt-2">
+                <li class="ftco-animate">
+                  <a
+                    href="https://wa.me/7005563060"
+                    title="Chat on WhatsApp"
+                    target="_blank"
+                    rel="noopener"
+                    ><span class="fa fa-whatsapp"></span
+                  ></a>
+                </li>
+                <!-- <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-facebook"></span></a>
+                </li>
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-instagram"></span></a>
+                </li> -->
+              </ul>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4 ml-md-4">
+              <h2 class="ftco-heading-2">Quick Links</h2>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="#home-section"
+                    ><span class="fa fa-chevron-right mr-2"></span>Home</a
+                  >
+                </li>
+                <li>
+                  <a href="#about-section"
+                    ><span class="fa fa-chevron-right mr-2"></span>About</a
+                  >
+                </li>
+                <!-- <li>
+                <a href="#services-section"><span class="fa fa-chevron-right mr-2"></span>Associate</a>
+              </li> -->
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Indus</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>E-Commerce</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><span class="fa fa-chevron-right mr-2"></span>Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Projects</h2>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="worldbank.html" target="_blank"
+                    ><span class="fa fa-chevron-right mr-2"></span>World Bank</a
+                  >
+                </li>
+                <li>
+                  <a href="indus.html" target="_blank"
+                    ><span class="fa fa-chevron-right mr-2"></span>Dishari
+                    Publication</a
+                  >
+                </li>
+                <li>
+                  <a href="birds_report.html" target="_blank"
+                    ><span class="fa fa-chevron-right mr-2"></span>Birds
+                    Publication</a
+                  >
+                </li>
+                <li>
+                  <a href="bamboo_tree.html" target="_blank"
+                    ><span class="fa fa-chevron-right mr-2"></span>Bamboo
+                    Tree</a
+                  >
+                </li>
+                <li>
+                  <a href="savethewatersource.html" target="_blank"
+                    ><span class="fa fa-chevron-right mr-2"></span>Water
+                    Source</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Have a Questions?</h2>
+              <div class="block-23 mb-3">
+                <ul>
+                  <li>
+                    <span class="icon fa fa-map marker"></span
+                    ><span class="text">South Tripura</span>
+                  </li>
+                  <li style="margin-bottom: 0px">
+                    <a href="tel:+7005563060"
+                      ><span class="icon fa fa-phone"></span
+                      ><span class="text">+91&nbsp;70055&nbsp;63060</span></a
+                    >
+                  </li>
+                  <li style="margin-top: -5px">
+                    <a href="mailto:dishari21@yahoo.co.in"
+                      ><span class="icon fa fa-paper-plane pr-4"></span
+                      ><span class="text">dishari21@yahoo.co.in</span></a
+                    >
+                  </li>
+                </ul>
+              </div>
+              <ul class="ftco-footer-social list-unstyled mt-2">
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-twitter"></span></a>
+                </li>
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-facebook"></span></a>
+                </li>
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-instagram"></span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12 text-center" style="margin-top: -80px">
+            <p>
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+
+              <!-- Copyright &copy;
+              <script>
+                document.write(new Date().getFullYear());
+              </script>
+              All rights reserved | This template is made with
+              <i class="fa fa-heart" aria-hidden="true"></i> by
+              <a href="https://colorlib.com" target="_blank">Colorlib</a> -->
+
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+            </p>
+            <p>© 2025 Codes Atlas. All Rights Reserved</p>
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

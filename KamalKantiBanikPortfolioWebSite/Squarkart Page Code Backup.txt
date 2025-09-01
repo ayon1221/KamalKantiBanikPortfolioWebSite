@@ -1,0 +1,522 @@
+<div class="squarkart_top_main_outer_div_squarkart_page">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="squarkart_top_left_main_header_squarkart_page">
+              <h1>Squarkart - Your E-Business Partner</h1>
+              <p>
+                Dishari Global is an emerging e-business platform dedicated to
+                helping your business grow. We believe e-business is one of the
+                most effective ways to reach global markets, and our platform
+                makes it simple to sell products worldwide right from home.
+              </p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="squarkary_top_right_only_image_outer_div">
+              <img src="images/squarkart_top_right_image_1.PNG" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-6">
+            <div>
+              <img src="images/squarkart_top_right_image_1.PNG" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div>
+              <div class="row">
+                <div class="col-sm-4">
+                  <div class="our_goal_section_right_3_div_squarkart_page">
+                    <div
+                      class="our_goal_section_right_3_round_div_squarkart_page"
+                    ></div>
+                    <h1
+                      class="our_goal_section_right_3_div_squarkart_page_h1_tag"
+                    >
+                      Minimal Cost
+                    </h1>
+                    <p>Reach everyone's doorstep at very minimal cost.</p>
+                  </div>
+                </div>
+                <div class="col-sm-4">
+                  <div class="our_goal_section_right_3_div_squarkart_page">
+                    <div
+                      class="our_goal_section_right_3_round_div_squarkart_page"
+                    ></div>
+                    <h1
+                      class="our_goal_section_right_3_div_squarkart_page_h1_tag"
+                    >
+                      Online Webpage
+                    </h1>
+                    <p>Showcase your products on our platform.</p>
+                  </div>
+                </div>
+                <div class="col-sm-4">
+                  <div class="our_goal_section_right_3_div_squarkart_page">
+                    <div
+                      class="our_goal_section_right_3_round_div_squarkart_page"
+                    ></div>
+                    <h1
+                      class="our_goal_section_right_3_div_squarkart_page_h1_tag"
+                    >
+                      Delivery Services
+                    </h1>
+                    <p>Provide online delivery services nationwide.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <div>
+            <ul>
+              <li>Top Ads</li>
+              <li>Personalized Pages</li>
+              <li>Secure Transactions</li>
+            </ul>
+            <p>
+              We offer top/premium advertisements. Get an easy subscription
+              system. Enjoy efficient customer service. Benefit from secure
+              financial transactions. Create personalized pages.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div>
+            <img src="images/squarkart_top_right_image_1.PNG" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div>Why Subscribe to Dishari Global?</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <div>
+            <h1>Maximum Reach</h1>
+            <p>Ensure maximum reach for your product.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div>
+            <h1>Increased Sales</h1>
+            <p>Assist you in selling products nationwide.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div>
+            <h1>Multi-Label Marketing</h1>
+            <p>Assure the highest visibility for your product.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div>
+            <img
+              src="images/SquuarkartHassleFreeBusinessSubscription.PNG"
+              alt=""
+            />
+          </div>
+        </div>
+        <div class="col-lg-12">
+          <div>
+            <ul>
+              <li>
+                <h3>Register</h3>
+                <p>Easily enjoy benefits by registering.</p>
+              </li>
+              <li>
+                <h3>Subscribe</h3>
+                <p>Avail complete features through our packages.</p>
+              </li>
+              <li>
+                <h3>Our Team</h3>
+                <p>Our team will take care of everything.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <h1>Why Trust Dishari Global?</h1>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div>
+            <div class="row">
+              <div class="col-md-6">
+                <div>
+                  <h3>Quality Assurance</h3>
+                  <p>We offer the highest quality assurance.</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div>
+                  <h3>Competitive Pricing</h3>
+                  <p>We offer the most competitive pricing.</p>
+                </div>
+              </div>
+            </div>
+            <div class="row col-md-12">
+              <div>
+                <h3>No Commission</h3>
+                <p>We do not charge any commission on your sales.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div>
+            <img src="images/SquarkartWhyTrustSquarkartGlobal.PNG" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div>
+            <h1>Comprehensive E-Business Solutions</h1>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div>
+            <h3>Custom Websites</h3>
+            <p>
+              Professionally designed websites to showcase your products.
+              User-friendly interface to attract more customers.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div>
+            <h3>Mobile Applications</h3>
+            <p>
+              Native mobile apps for both iOS and Android. Reach customers on
+              their favorite devices.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div>
+            <h3>Delivery Apps</h3>
+            <p>
+              Manage deliveries with our dedicated delivery apps. Realtime
+              tracking ensures efficient logistics.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div>
+            <h3>AI-Enhanced Search</h3>
+            <p>
+              Intelligent search capabilities for personalized recommendations.
+              Improve product discovery and sales.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <div>
+            <h1>
+              Empowering Businesses of All Sizes to Achieve Extraordinary
+              Potentia
+            </h1>
+            <p>
+              Become a Squarkart Global franchisee and expand your business
+              reach.
+            </p>
+            <p>
+              Our platform empowers you to unlock your business's full potential
+              and achieve growth.
+            </p>
+            <div class="row">
+              <div class="col-md-6">
+                <div>
+                  <h3>Brand Recognition</h3>
+                  <p>Leverage the Dishari Global brand to attract customers.</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div>
+                  <h3>Marketing Support</h3>
+                  <p>Benefit from our comprehensive marketing campaigns</p>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-12">
+                <div>
+                  <h3>Technical Assistance</h3>
+                  <p>Get ongoing technical support from our expert team.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div>
+            <img
+              src="images/SquarkartEmpoweringBusinessesOfAllSizesToAchieveExtraordinaryPotentis.PNG"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <div>
+            <img src="images/SquarkartEndUserImage.PNG" alt="" />
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div>
+            <h1>End User</h1>
+            <ul>
+              <li>
+                <h3>Convenient Shopping:</h3>
+                <p>Anytime access, wide product range, and doorstep delivery</p>
+              </li>
+              <li>
+                <h3>Seamless Experience:</h3>
+                <p>
+                  Secure payment options, simple returns, and real-time order
+                  tracking.
+                </p>
+              </li>
+              <li>
+                <h3>Personalized Offers</h3>
+                <p>
+                  Tailored recommendations make shopping faster and more
+                  engaging.
+                </p>
+              </li>
+              <li>
+                <h3>Enhanced Value</h3>
+                <p>
+                  Competitive prices combined with user-friendly features for a
+                  rewarding experience
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <h1>Vendor Benefits</h1>
+        <div class="row">
+          <div class="col-md-3">
+            <div>
+              <h3>Low Entry Cost</h3>
+              <p>Affordable 999/month listing fee with no large setup costs.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div>
+              <h3>Multi-Stream Income</h3>
+              <p>Earnings from sales, reselling, referrals, and bundles.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div>
+              <h3>Platform-Driven Demand</h3>
+              <p>
+                Boost visibility via marketing campaigns and special events.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div>
+              <h3>Business Support</h3>
+              <p>
+                Access toolkits, upskilling, and ongoing operational support.
+              </p>
+            </div>
+          </div>
+        </div>
+        <p>
+          Vendors gain direct customer access, equity-like rewards, and
+          generational income opportunities
+        </p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <div>
+            <img
+              src="images/Squarkart_Unlock_exclusive_subsrripption__plans_rriced_for_your_budget.PNG"
+              alt=""
+            />
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div>
+            <h1>Unlock exclusive Subscription plans priced for your budget!</h1>
+            <div class="row">
+              <div class="col-md-6">
+                <div>
+                  <h2>199</h2>
+                  <h3>Basic</h3>
+                  <p>20 Ads, 180 hours banner/top ad view, personalized page</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div>
+                  <h2>599</h2>
+                  <h3>Standard</h3>
+                  <p>
+                    35 Ads, 300 hours banner/top ad view, personalized page.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-12">
+                <div>
+                  <h2>999</h2>
+                  <h3>Premium</h3>
+                  <p>
+                    60 Ads, 600 hours banner/top ad view, personalized page.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div><h1>Customer Benefits</h1></div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-3">
+          <div>
+            <h3>Hyperlocal Shopping</h3>
+            <p>Buy from local, ethical, and verified vendors.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div>
+            <h3>Fast & Flexible Delivery</h3>
+            <p>Local delivery in hours, not days.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div>
+            <h3>Direct Chat</h3>
+            <p>Speak directly with vendors for custom needs or queries.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div>
+            <h3>Transparent Pricing</h3>
+            <p>No hidden charges or platform markups.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div>
+            <h3>Support Local & Environment</h3>
+            <p>Purchases support livelihoods and water projects.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div>
+            <h3>Combo Offers</h3>
+            <p>Personalized deals and community bundles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div>
+            <h1>Delivery System Overview</h1>
+            <table class="table">
+              <thead class="thead-dark">
+                <tr>
+                  <th scope="col">Type</th>
+                  <th scope="col">Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Local Delivery</th>
+                  <td>
+                    Hyperlocal delivery within 5310 km via verified delivery
+                    partners.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Scheduled or Instant</th>
+                  <td>
+                    Customers select delivery slots; vendors manage pickups
+                    accordingly.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Tech-Enabled</th>
+                  <td>
+                    Real-time tracking, notifications, and cash on delivery
+                    support.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Partner Earnings</th>
+                  <td>
+                    Delivery partners earn per order plus referral bonuses for
+                    growth
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>

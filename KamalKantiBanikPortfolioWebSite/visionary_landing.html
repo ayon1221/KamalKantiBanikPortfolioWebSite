@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Visionary</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link rel="stylesheet" href="css/animate.css" />
+
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+
+    <link rel="stylesheet" href="css/flaticon.css" />
+    <link rel="stylesheet" href="css/worldbank.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Add Google Font Start -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Add Google Font End -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .navbar-brand.logo_text_style {
+        font-weight: bold;
+        font-size: 18px;
+        margin-right: 10%;
+      }
+
+      .nav-link {
+        color: #fff !important;
+      }
+
+      .nav-link:hover {
+        text-decoration: underline;
+      }
+
+      .offcanvas {
+        width: 250px;
+      }
+
+      html {
+        scroll-padding-top: 70px;
+      }
+
+      [id] {
+        scroll-margin-top: 70px;
+      }
+    </style>
+  </head>
+  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler d-lg-none me-2"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+          aria-controls="mobileMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <a
+          class="navbar-brand logo_text_style"
+          href="https://kamalkantibanik.in/"
+          >Kamal Kanti Banik</a
+        >
+
+        <div class="collapse navbar-collapse d-none d-lg-block" id="ftco-nav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a href="https://kamalkantibanik.in/" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a
+                href="https://kamalkantibanik.in/#about-section"
+                class="nav-link"
+                >About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                href="https://kamalkantibanik.in/#projects-section"
+                class="nav-link"
+                >Projects</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="https://kamalkantibanik.in/indus" class="nav-link"
+                >INDUS</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="https://kamalkantibanik.in/squarkart" class="nav-link"
+                >e‑COMMERCE</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                href="https://kamalkantibanik.in/#contact-section"
+                class="nav-link"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Offcanvas placed _outside_ nav for proper Bootstrap behavior -->
+    <div
+      class="offcanvas offcanvas-start text-bg-dark d-lg-none"
+      tabindex="-1"
+      id="mobileMenu"
+      aria-labelledby="mobileMenuLabel"
+      data-bs-hideresize="true"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="mobileMenuLabel">Menu</h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a
+              href="https://kamalkantibanik.in/#home-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://kamalkantibanik.in/#about-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >About</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://kamalkantibanik.in/#projects-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >Projects</a
+            >
+          </li>
+          <li class="nav-item">
+            <a href="https://kamalkantibanik.in/indus" class="nav-link"
+              >INDUS</a
+            >
+          </li>
+          <li class="nav-item">
+            <a href="https://kamalkantibanik.in/squarkart" class="nav-link"
+              >e‑COMMERCE</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://kamalkantibanik.in/#contact-section"
+              class="nav-link"
+              data-bs-dismiss="offcanvas"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document.querySelectorAll(".offcanvas .nav-link").forEach((link) => {
+        link.addEventListener("click", function () {
+          const offcanvasEl = bootstrap.Offcanvas.getInstance(
+            document.getElementById("mobileMenu")
+          );
+          if (offcanvasEl) offcanvasEl.hide();
+          const target = document.querySelector(this.getAttribute("href"));
+          setTimeout(() => {
+            if (target) target.scrollIntoView({ behavior: "smooth" });
+          }, 300);
+        });
+      });
+    </script>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #f4f7fb;
+        color: #333;
+        /* padding: 40px 20px; */
+      }
+
+      h1 {
+        text-align: center;
+        color: #2e7d32;
+        margin-bottom: 40px;
+        font-size: 2.5rem;
+      }
+
+      .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .card {
+        background: #fff;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        width: 300px;
+        text-decoration: none;
+        color: inherit;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 16px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .card-content {
+        padding: 20px;
+      }
+
+      .card-content h2 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+        color: #1b5e20;
+      }
+
+      .card-content p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        color: #555;
+      }
+
+      @media (max-width: 768px) {
+        .card {
+          width: 100%;
+          max-width: 90%;
+        }
+      }
+      .only_visionary_landing_padding_visionary_landing_page {
+        padding: 100px 0px 50px 0px;
+      }
+    </style>
+
+    <div class="only_visionary_landing_padding_visionary_landing_page">
+      <h1>Explore Our Visionary Initiatives</h1>
+
+      <div class="card-container">
+        <!-- <a href="https://kamalkantibanik.in/savethewatersource" class="card">
+          <img
+            src="images/visionary_landing_bamboo_image.png"
+            alt="Bamboo for Sustainable Future"
+          />
+          <div class="card-content">
+            <h2>Save The Water Source</h2>
+            <p>
+              Promoting bamboo as a renewable, eco-friendly resource for a
+              greener and resilient economy.
+            </p>
+          </div>
+        </a> -->
+        <a href="https://kamalkantibanik.in/squarkart" class="card">
+          <img
+            src="images/blog_squarkart.jpg"
+            alt="SquarKart – Commerce for Conservation"
+          />
+          <div class="card-content">
+            <h2>SquarKart – Commerce for Conservation</h2>
+            <p>
+              Bridging eCommerce and ecological sustainability through
+              responsible trade and rural empowerment.
+            </p>
+          </div>
+        </a>
+
+        <a href="https://kamalkantibanik.in/savingfish" class="card">
+          <img src="images/SavingFish_1.jpg" alt="River & Fish Conservation" />
+          <div class="card-content">
+            <h2>River & Fish Conservation</h2>
+            <p>
+              Highlighting fish biodiversity loss and livelihood challenges due
+              to river ecosystem degradation in Tripura.
+            </p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <footer
+      class="ftco-footer ftco-section"
+      style="padding-bottom: 0px; padding-top: 30px"
+    >
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Lets talk about</h2>
+              <p>
+                Kamal Kanti Banik – Visionary entrepreneur, independent
+                researcher, and dedicated protector of India’s cultural and
+                environmental heritage, working from Belonia, Tripura to drive
+                innovation, awareness, and grassroots change.
+              </p>
+              <!-- <p><a href="#" class="btn btn-primary">Learn more</a></p> -->
+              <ul class="ftco-footer-social list-unstyled mt-2">
+                <li class="ftco-animate">
+                  <a
+                    href="https://wa.me/7005563060"
+                    title="Chat on WhatsApp"
+                    target="_blank"
+                    rel="noopener"
+                    ><span class="fa fa-whatsapp"></span
+                  ></a>
+                </li>
+                <!-- <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-facebook"></span></a>
+                </li>
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-instagram"></span></a>
+                </li> -->
+              </ul>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4 ml-md-4">
+              <h2 class="ftco-heading-2">Quick Links</h2>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="https://kamalkantibanik.in/"
+                    ><span class="fa fa-chevron-right mr-2"></span>Home</a
+                  >
+                </li>
+                <li>
+                  <a href="https://kamalkantibanik.in/#about-section"
+                    ><span class="fa fa-chevron-right mr-2"></span>About</a
+                  >
+                </li>
+                <li>
+                  <a href="https://kamalkantibanik.in/#projects-section"
+                    ><span class="fa fa-chevron-right mr-2"></span>Project</a
+                  >
+                </li>
+                <li>
+                  <a href="https://kamalkantibanik.in/indus"
+                    ><span class="fa fa-chevron-right mr-2"></span>Indus</a
+                  >
+                </li>
+                <li>
+                  <a href="https://kamalkantibanik.in/squarkart"
+                    ><span class="fa fa-chevron-right mr-2"></span>e-Commerce</a
+                  >
+                </li>
+                <li>
+                  <a href="https://kamalkantibanik.in/#contact-section"
+                    ><span class="fa fa-chevron-right mr-2"></span>Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Projects</h2>
+              <ul class="list-unstyled">
+                <li>
+                  <a
+                    href="https://kamalkantibanik.in/bambooprojectSA"
+                    target="_blank"
+                    ><span class="fa fa-chevron-right mr-2"></span>Bamboo
+                    Project</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://kamalkantibanik.in/savethewatersource"
+                    target="_blank"
+                    ><span class="fa fa-chevron-right mr-2"></span>Save Water</a
+                  >
+                </li>
+                <li>
+                  <a href="https://kamalkantibanik.in/squarkart" target="_blank"
+                    ><span class="fa fa-chevron-right mr-2"></span>Squarkart</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Have a Questions?</h2>
+              <div class="block-23 mb-3">
+                <ul>
+                  <li>
+                    <span class="icon fa fa-map marker"></span
+                    ><span class="text">South Tripura</span>
+                  </li>
+                  <li style="margin-bottom: 0px">
+                    <a href="tel:+7005563060"
+                      ><span class="icon fa fa-phone"></span
+                      ><span class="text">+91&nbsp;70055&nbsp;63060</span></a
+                    >
+                  </li>
+                  <li style="margin-top: -5px">
+                    <a href="mailto:dishari21@yahoo.co.in"
+                      ><span class="icon fa fa-paper-plane pr-4"></span
+                      ><span class="text">dishari21@yahoo.co.in</span></a
+                    >
+                  </li>
+                </ul>
+              </div>
+              <ul class="ftco-footer-social list-unstyled mt-2">
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-twitter"></span></a>
+                </li>
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-facebook"></span></a>
+                </li>
+                <li class="ftco-animate">
+                  <a href="#"><span class="fa fa-instagram"></span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12 text-center" style="margin-top: -80px">
+            <p>
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+
+              <!-- Copyright &copy;
+              <script>
+                document.write(new Date().getFullYear());
+              </script>
+              All rights reserved | This template is made with
+              <i class="fa fa-heart" aria-hidden="true"></i> by
+              <a href="https://colorlib.com" target="_blank">Colorlib</a> -->
+
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+            </p>
+            <p>© 2025 Codes Atlas. All Rights Reserved</p>
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- loader -->
+    <div id="ftco-loader" class="show fullscreen">
+      <svg class="circular" width="48px" height="48px">
+        <circle
+          class="path-bg"
+          cx="24"
+          cy="24"
+          r="22"
+          fill="none"
+          stroke-width="4"
+          stroke="#eeeeee"
+        />
+        <circle
+          class="path"
+          cx="24"
+          cy="24"
+          r="22"
+          fill="none"
+          stroke-width="4"
+          stroke-miterlimit="10"
+          stroke="#F96D00"
+        />
+      </svg>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/scrollax.min.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+    <script src="js/google-map.js"></script>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
